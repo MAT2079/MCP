@@ -9,9 +9,6 @@ This repository contains a complete starter implementation for the final assignm
 
 See `requirements.txt` for Python dependencies and `scripts/run_servers.ps1` to start both MCP servers locally.
 
-Notes:
-- The code is scaffolded and provides working, minimal implementations of the servers and workflow. You should fill in model keys and expand RAG data for your chosen use case.
-- Use Option A/B/C/D (choose one) and update the dataset files under the knowledge server resources.
 
 Quick start (PowerShell):
 
