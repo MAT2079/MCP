@@ -1,0 +1,17 @@
+{
+  "agent": "reviewer",
+  "tool": "generate_structured_report",
+  "request": {
+    "title": "Automated Analyst Report",
+    "summary": "Analyst computed risk scores for 3 companies",
+    "recommendations": [
+      "Review ACME CORP (risk: 30.0)",
+      "Review ACME CORP (risk: 30.0)",
+      "Review ACME CORP (risk: 30.0)"
+    ]
+  },
+  "response": {
+    "report_markdown": "# Automated Analyst Report\n\n## Summary\n\nAnalyst computed risk scores for 3 companies\n\n## Recommendations\n\n- Review ACME CORP (risk: 30.0)\n- Review ACME CORP (risk: 30.0)\n- Review ACME CORP (risk: 30.0)\n"
+  },
+  "status": "success"
+}

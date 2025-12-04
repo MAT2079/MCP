@@ -1,0 +1,35 @@
+{
+  "query": "ACME revenue Q3",
+  "search_results": {
+    "query": "ACME revenue Q3",
+    "results": []
+  },
+  "bm25_hits": [
+    [
+      0,
+      3.429690249912854,
+      "ACME CORP reported revenue of $1,200,000 in Q3 2024. Operating margin down 2%."
+    ],
+    [
+      5,
+      1.2191651432652304,
+      "Market note: Saudi technology sector shows increased investment appetite in Q3 2024."
+    ],
+    [
+      1,
+      0.7889923113839121,
+      "ACME CORP internal policy: all financials are restricted and require approval."
+    ],
+    [
+      6,
+      0.7889923113839121,
+      "Analyst commentary: ACME CORP's margins hit by supply chain issues."
+    ],
+    [
+      2,
+      0.0,
+      "Company XYZ shows strong growth in SaaS with PRODUCT-A and PRODUCT-B."
+    ]
+  ],
+  "entities": []
+}

@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+requests
+transformers
+sentence-transformers
+faiss-cpu
+rank_bm25
+networkx
+pyvis
+langgraph
+python-multipart
+pandas
+pyyaml
+python-dotenv
+nltk
+scikit-learn
+spacy

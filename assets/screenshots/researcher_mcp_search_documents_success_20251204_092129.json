@@ -1,0 +1,13 @@
+{
+  "agent": "researcher",
+  "tool": "search_documents",
+  "request": {
+    "query": "ACME revenue Q3",
+    "top_k": 5
+  },
+  "response": {
+    "query": "ACME revenue Q3",
+    "results": []
+  },
+  "status": "success"
+}

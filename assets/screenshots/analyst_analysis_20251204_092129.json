@@ -1,0 +1,31 @@
+{
+  "companies": [
+    {
+      "name": "ACME CORP",
+      "revenue": 1200000,
+      "sector": "Technology",
+      "risk": {
+        "risk_score": 30.0,
+        "explanation": "Simple heuristic: higher revenue reduces baseline risk."
+      }
+    },
+    {
+      "name": "ACME CORP",
+      "revenue": 1200000,
+      "sector": "Technology",
+      "risk": {
+        "risk_score": 30.0,
+        "explanation": "Simple heuristic: higher revenue reduces baseline risk."
+      }
+    },
+    {
+      "name": "ACME CORP",
+      "revenue": 1200000,
+      "sector": "Technology",
+      "risk": {
+        "risk_score": 30.0,
+        "explanation": "Simple heuristic: higher revenue reduces baseline risk."
+      }
+    }
+  ]
+}

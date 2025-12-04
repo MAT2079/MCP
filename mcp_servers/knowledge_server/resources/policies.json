@@ -1,0 +1,6 @@
+{
+  "policies": [
+    {"id": "p1", "title": "Data Use Policy", "text": "Company data must be used in compliance with regional law. Confidential financials are restricted."},
+    {"id": "p2", "title": "Security Policy", "text": "All employees must use MFA and approved devices for access."}
+  ]
+}

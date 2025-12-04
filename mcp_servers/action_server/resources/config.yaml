@@ -1,0 +1,4 @@
+default_weights:
+  relevance: 0.6
+  recency: 0.2
+  authority: 0.2

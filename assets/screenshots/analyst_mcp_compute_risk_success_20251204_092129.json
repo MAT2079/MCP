@@ -1,0 +1,18 @@
+{
+  "agent": "analyst",
+  "tool": "compute_risk",
+  "request": {
+    "name": "ACME CORP",
+    "revenue": 1200000,
+    "sector": "Technology",
+    "risk": {
+      "risk_score": 30.0,
+      "explanation": "Simple heuristic: higher revenue reduces baseline risk."
+    }
+  },
+  "response": {
+    "risk_score": 30.0,
+    "explanation": "Simple heuristic: higher revenue reduces baseline risk."
+  },
+  "status": "success"
+}
